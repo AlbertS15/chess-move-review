@@ -1,0 +1,47 @@
+#cmr-badge {
+  position: absolute;
+  z-index: 99999;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  background: #262421;
+  color: #fff;
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+#cmr-badge .cmr-label {
+  padding: 2px 8px;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+#cmr-badge .cmr-eval {
+  opacity: 0.75;
+  font-weight: 500;
+}
+
+#cmr-badge .cmr-best {
+  opacity: 0.9;
+  font-weight: 500;
+}
+
+#cmr-badge.cmr-brilliant .cmr-label  { background: #26c2a3; color: #10221e; }
+#cmr-badge.cmr-best .cmr-label       { background: #81b64c; color: #14200a; }
+#cmr-badge.cmr-excellent .cmr-label  { background: #95bb4a; color: #17200c; }
+#cmr-badge.cmr-good .cmr-label       { background: #95af77; color: #141a0e; }
+#cmr-badge.cmr-inaccuracy .cmr-label { background: #f7c631; color: #2b2205; }
+#cmr-badge.cmr-mistake .cmr-label    { background: #ffa459; color: #2e1908; }
+#cmr-badge.cmr-blunder .cmr-label    { background: #fa412d; color: #2b0803; }
+
+#cmr-badge.cmr-thinking {
+  opacity: 0.7;
+  font-style: italic;
+  font-weight: 500;
+}

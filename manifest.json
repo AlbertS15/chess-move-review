@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Ход-ревью — chess.com",
+  "version": "1.0.0",
+  "description": "Сразу после вашего хода показывает его оценку: блестяще, лучший ход, неточность, ошибка, зевок. Без подсказок вперёд.",
+  "permissions": ["storage", "offscreen"],
+  "background": { "service_worker": "background.js" },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Ход-ревью"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.chess.com/*"],
+      "js": ["lib/chess.js", "content.js"],
+      "css": ["overlay.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { width: 260px; font-family: 'Segoe UI', Roboto, Arial, sans-serif; margin: 0; padding: 14px; background: #262421; color: #eee; }
+    h1 { font-size: 15px; margin: 0 0 12px; }
+    .row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; gap: 8px; }
+    label { font-size: 13px; }
+    select, input[type="range"] { accent-color: #81b64c; }
+    select { background: #3d3a37; color: #eee; border: 1px solid #555; border-radius: 6px; padding: 4px 6px; }
+    .switch { position: relative; width: 42px; height: 22px; }
+    .switch input { display: none; }
+    .slider { position: absolute; inset: 0; background: #555; border-radius: 22px; cursor: pointer; transition: .2s; }
+    .slider:before { content: ""; position: absolute; width: 16px; height: 16px; left: 3px; top: 3px; background: #fff; border-radius: 50%; transition: .2s; }
+    input:checked + .slider { background: #81b64c; }
+    input:checked + .slider:before { transform: translateX(20px); }
+    .hint { font-size: 11px; color: #999; line-height: 1.4; }
+  </style>
+</head>
+<body>
+  <h1>Ход-ревью</h1>
+  <div class="row">
+    <label for="enabled">Включено</label>
+    <span class="switch">
+      <input type="checkbox" id="enabled">
+      <span class="slider"></span>
+    </span>
+  </div>
+  <div class="row">
+    <label for="depth">Глубина</label>
+    <span><input type="range" id="depth" min="8" max="18" step="1" style="width:110px"> <b id="depthVal"></b></span>
+  </div>
+  <div class="row">
+    <label for="colorMode">Чей ход оценивать</label>
+    <select id="colorMode">
+      <option value="auto">Авто</option>
+      <option value="white">Белые</option>
+      <option value="black">Чёрные</option>
+      <option value="both">Оба</option>
+    </select>
+  </div>
+  <p class="hint">Оценка появляется после сделанного хода и подсказок вперёд не даёт. В рейтинговых партиях движки запрещены правилами chess.com — используйте в анализе, против ботов или в тренировке.</p>
+  <script src="popup.js"></script>
+</body>
+</html>
